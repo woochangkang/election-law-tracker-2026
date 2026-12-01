@@ -1,0 +1,26 @@
+{
+ "run_date": "2026-12-02",
+ "window": {"news_from": "2026-12-01", "news_to": "2026-12-02"},
+ "updates": [],
+ "checks": [
+  {"case_id": "nj-rnc-rolls", "note": "12/2 검색 기준 새 결정·명령 확인 못 함(최신 날짜 항목은 9월 기사)"},
+  {"case_id": "usps-rule", "note": "12/2 대법원 docket 26A305 마지막 항목 9/14, 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/2 대법원 docket 26A124 마지막 항목 8/24, 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/2 대법원 docket 26A308 마지막 항목 9/25, 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/2 대법원 docket 26A304·26A326·26A388 마지막 항목 9/25 이전, 새 항목 없음"},
+  {"case_id": "az-mfv", "note": "12/2 대법원 docket 25-1017 마지막 항목 11/12, 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/2 대법원 docket 26A512 마지막 항목 10/22, 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/2 대법원 docket 26A624 마지막 항목 11/2, 새 항목 없음"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {
+  "searches_R_side": 3, "searches_D_side": 3, "searches_topic": 5,
+  "followups_due": 1, "followups_checked": 1,
+  "scotus": {"term": "26", "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"],
+   "dockets_checked": ["26A305","26A308","26A304","26A326","26A388","26A512","26A624","25-1017","26A124"],
+   "new_entries": 0, "blocked": []},
+  "blocked_sites": [],
+  "notes": "명령 목록 최신 11/24 Miscellaneous Order(전일과 같음, PDF는 열지 않음), 명령 관련 의견 최신 11/16, 판결 최신 11/9. 추적 docket 9건 모두 새 항목 없음. 공화 측 3회(RNC 명부·DOJ 명부·인증/재검표), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 5회(우편투표·재획정·시민권 증명·선거자금·SCOTUSblog). 검색 결과 대부분 오래됐거나 날짜가 불분명해 수집 구간의 새 소송·명령은 확인하지 못함(검색 요약 기준). 후속 확인 nj-rnc-rolls는 검색 1회로 확인. CourtListener는 열지 않음."
+ }
+}
