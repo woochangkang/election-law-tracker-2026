@@ -7,3 +7,4 @@ cases/
 
 /.quarto/
 **/*.quarto_ipynb
+/status.json

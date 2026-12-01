@@ -5,7 +5,9 @@ project:
     - "*.qmd"
     - "cases/*.qmd"
     - "briefings/*.md"
+  pre-render: scripts/write_status.py   # 허브가 읽는 status.json (자료 기준일)
   resources:
+    - status.json
     - assets/*.js
     - assets/figures/*.png
 
