@@ -1,0 +1,82 @@
+{
+ "run_date": "2026-12-03",
+ "window": {
+  "news_from": "2026-12-02",
+  "news_to": "2026-12-03"
+ },
+ "updates": [],
+ "checks": [
+  {
+   "case_id": "usps-rule",
+   "note": "12/3 대법원 docket 26A305 마지막 항목 9/14, 새 항목 없음"
+  },
+  {
+   "case_id": "eo14399",
+   "note": "12/3 대법원 docket 26A124 마지막 항목 8/24, 새 항목 없음"
+  },
+  {
+   "case_id": "save-db",
+   "note": "12/3 대법원 docket 26A308 마지막 항목 9/25, 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/3 대법원 docket 26A304·26A326·26A388 마지막 항목 9/25 이전, 새 항목 없음"
+  },
+  {
+   "case_id": "az-mfv",
+   "note": "12/3 대법원 docket 25-1017 마지막 항목 11/12, 새 항목 없음"
+  },
+  {
+   "case_id": "nh-student-id",
+   "note": "12/3 대법원 docket 26A512 마지막 항목 10/22, 새 항목 없음"
+  },
+  {
+   "case_id": "ca-doj-ballots",
+   "note": "12/3 대법원 docket 26A624 마지막 항목 11/2, 새 항목 없음"
+  },
+  {
+   "case_id": "eo14248",
+   "note": "12/3 검색 기준 새 명령 확인 못 함(검색 요약 기준, 최신 항목은 7월 제1순회 결정)"
+  },
+  {
+   "case_id": "ak-taylor",
+   "note": "12/3 검색 기준 새 결정 확인 못 함(검색 요약 기준, 최신 항목은 8월 알래스카 대법원 결정)"
+  },
+  {
+   "case_id": "tx-potter-handcount",
+   "note": "12/3 검색 기준 새 결정 확인 못 함(검색 요약 기준, 최신 항목은 10월 말 기사)"
+  }
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {
+  "searches_R_side": 3,
+  "searches_D_side": 3,
+  "searches_topic": 5,
+  "followups_due": 3,
+  "followups_checked": 3,
+  "scotus": {
+   "term": "26",
+   "pages_opened": [
+    "ordersofthecourt/26",
+    "relatingtoorders/26",
+    "slipopinion/26"
+   ],
+   "dockets_checked": [
+    "26A305",
+    "26A308",
+    "26A304",
+    "26A326",
+    "26A388",
+    "26A512",
+    "26A624",
+    "25-1017",
+    "26A124"
+   ],
+   "new_entries": 0,
+   "blocked": []
+  },
+  "blocked_sites": [],
+  "notes": "명령 목록에 12/1자 Miscellaneous Order 3건이 새로 올랐으나 PDF 주소를 알 수 없어(추정 URL 404) 내용을 확인하지 못함. 검색으로도 12/1 선거 관련 명령은 확인되지 않음(미확인 범위). 명령 관련 의견 최신 11/16, 판결 최신 11/9. 추적 docket 9건 새 항목 없음. 공화 측 3회(RNC 명부·DOJ 명부·인증/재검표), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 5회(우편투표·재획정·선거자금·인증·시민권 증명). 후속 확인 3건(eo14248·ak-taylor·tx-potter-handcount)은 검색 1회씩, 검색 요약 기준. 검색 결과 대부분 오래돼 수집 구간의 새 소송·명령은 확인하지 못함(검색 요약 기준)."
+ }
+}
