@@ -1,0 +1,99 @@
+{
+ "run_date": "2026-12-06",
+ "window": {
+  "news_from": "2026-12-05",
+  "news_to": "2026-12-06"
+ },
+ "updates": [
+  {
+   "case_id": "az-mfv",
+   "date": "2026-09-04",
+   "text": "연방대법원 docket에 12월 8일(화) 변론 지정이 기록돼 있다. 변론 기일을 12/8로 바로잡는다. 판결은 아직 없다.",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html",
+   "outlet": "Supreme Court",
+   "tier": "court",
+   "next_date": "2026-12-08",
+   "next_kr": "변론 12/8"
+  }
+ ],
+ "checks": [
+  {
+   "case_id": "usps-rule",
+   "note": "12/6 docket 26A305 마지막 항목 9/14, 새 항목 없음"
+  },
+  {
+   "case_id": "eo14399",
+   "note": "12/6 docket 26A124 마지막 항목 8/24, 새 항목 없음"
+  },
+  {
+   "case_id": "save-db",
+   "note": "12/6 docket 26A308 마지막 항목 9/25, 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/6 docket 26A304·26A326·26A388 마지막 항목 9/25, 새 항목 없음"
+  },
+  {
+   "case_id": "nh-student-id",
+   "note": "12/6 docket 26A512 마지막 항목 10/22, 새 항목 없음"
+  },
+  {
+   "case_id": "ca-doj-ballots",
+   "note": "12/6 docket 26A624 마지막 항목 11/2, 새 항목 없음"
+  },
+  {
+   "case_id": "doj-rolls",
+   "note": "12/6 검색 기준 10월 이후 새 판단 확인 못 함. 요약에는 DC 연방지법 10/9 판결을 대법원이 일시 정지했다는 문장이 있으나 날짜·출처를 확인하지 못해 반영하지 않음(검색 요약 기준)"
+  },
+  {
+   "case_id": "nh-hb1569",
+   "note": "12/6 검색 기준 새 결정 확인 못 함(검색 요약 기준)"
+  },
+  {
+   "case_id": "ca-doj-pressure-tro",
+   "note": "12/6 검색 기준 새 결정 확인 못 함(검색 요약 기준)"
+  },
+  {
+   "case_id": "sd-sb175",
+   "note": "12/6 검색 기준 새 결정 확인 못 함(검색 요약 기준)"
+  },
+  {
+   "case_id": "az-mfv",
+   "note": "12/6 docket 25-1017 기준 12/8 변론 지정 외 새 항목 없음"
+  }
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {
+  "searches_R_side": 3,
+  "searches_D_side": 3,
+  "searches_topic": 5,
+  "followups_due": 1,
+  "followups_checked": 1,
+  "scotus": {
+   "term": "26",
+   "pages_opened": [
+    "ordersofthecourt/26",
+    "relatingtoorders/26",
+    "slipopinion/26"
+   ],
+   "dockets_checked": [
+    "26A305",
+    "26A124",
+    "26A308",
+    "26A304",
+    "26A326",
+    "26A388",
+    "25-1017",
+    "26A512",
+    "26A624"
+   ],
+   "new_entries": 0,
+   "blocked": [
+    "orders/ordersofthecourt/26 목록 본문은 스크립트로 불러와 일자별 명령을 읽지 못함(페이지는 200)"
+   ]
+  },
+  "blocked_sites": [],
+  "notes": "명령 목록 페이지(ordersofthecourt/26)는 열렸으나 목록이 동적이라 12/5 이후 새 명령을 직접 확인하지 못함. 명령 관련 의견 최신 11/16, 판결 최신 11/9(직접 확인). 추적 docket 9건 새 항목 없음(25-1017은 12/8 변론 지정 확인). 공화 측 3회(RNC 명부·DOJ 명부·인증), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 5회(우편투표·재획정·시민권 증명·선거자금·명부). 검색 결과 대부분 오래돼 수집 구간 새 소송은 확인하지 못함(검색 요약 기준)."
+ }
+}
