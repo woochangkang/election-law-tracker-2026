@@ -1,0 +1,33 @@
+{
+ "run_date": "2026-12-08",
+ "window": {"news_from": "2026-12-07", "news_to": "2026-12-08"},
+ "updates": [],
+ "checks": [
+  {"case_id": "az-mfv", "note": "12/8 docket 25-1017 기준 11/12 이후 새 항목 없음. 변론은 12/8 예정대로(변론 결과는 다음 실행에서 확인)"},
+  {"case_id": "save-act", "note": "12/8 검색 기준 3월 상원 논의 이후 새 표결·서명 소식 확인하지 못함(검색 요약 기준)"},
+  {"case_id": "usps-rule", "note": "12/8 docket 26A305 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/8 docket 26A124 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/8 docket 26A308 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/8 docket 26A304·26A326·26A388 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/8 docket 26A512 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/8 docket 26A624 새 항목 없음"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {
+  "searches_R_side": 3,
+  "searches_D_side": 3,
+  "searches_topic": 6,
+  "followups_due": 2,
+  "followups_checked": 2,
+  "scotus": {
+   "term": "26",
+   "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"],
+   "dockets_checked": ["26A305", "26A124", "26A308", "26A304", "26A326", "26A388", "25-1017", "26A512", "26A624"],
+   "new_entries": 0,
+   "blocked": []
+  },
+  "blocked_sites": [],
+  "notes": "12/7 Order List PDF를 직접 열어 확인했고 선거 관련 항목은 없었다(26A545 Raji v. Weber, 캘리포니아 국무장관 상대 신청: 금지명령 신청 기각 — 내용을 확인하지 못해 기록하지 않음). 명령 관련 의견 12/7은 형사 사건 2건, 판결 목록 새 항목 없음. 웹 검색은 12월 새 소송 없이 과거 기사 위주(검색 요약 기준): 공화 측 3회(RNC 명부·DOJ 명부·인증), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 6회(우편투표·재획정·SAVE/시민권 증명·선거자금·명부 NVRA·인증). 법무부 명부 사건 대법원 일시 정지 보도는 계속 출처 미확인으로 반영하지 않음."
+ }
+}
