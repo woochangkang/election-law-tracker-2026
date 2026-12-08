@@ -1,0 +1,39 @@
+{
+ "run_date": "2026-12-09",
+ "window": {"news_from": "2026-12-08", "news_to": "2026-12-09"},
+ "updates": [
+  {
+   "case_id": "az-mfv", "date": "2026-12-08",
+   "text": "연방대법원이 RNC v. Mi Familia Vota(No. 25-1017) 구두변론을 열었다. 법무부(Acting Solicitor General Mooppan)가 공화당전국위원회 쪽을 지지해 함께 변론했다. docket에는 변론 사실만 기록돼 있고, 변론에서 오간 질문과 내용은 확인하지 못했다.",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html", "outlet": "Supreme Court", "tier": "court",
+   "status_kr": "대법원 12/8 구두변론 종료 — 판결 대기(선고일 미정)", "next_date": null, "next_kr": "대법원 판결 대기. 선고일은 확인하지 못했습니다"
+  }
+ ],
+ "checks": [
+  {"case_id": "usps-rule", "note": "12/9 docket 26A305 기준 9/14 이후 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/9 docket 26A124 기준 8/24 이후 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/9 docket 26A308 기준 9/25 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/9 docket 26A304·26A326·26A388 기준 9/25 이후 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/9 docket 26A512 기준 10/22 이후 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/9 docket 26A624 기준 11/2 이후 새 항목 없음"},
+  {"case_id": "save-act", "note": "12/9 검색 기준 새 표결·서명 소식 확인하지 못함(검색 요약 기준)"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {
+  "searches_R_side": 3,
+  "searches_D_side": 3,
+  "searches_topic": 7,
+  "followups_due": 1,
+  "followups_checked": 1,
+  "scotus": {
+   "term": "26",
+   "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"],
+   "dockets_checked": ["26A305", "26A124", "26A308", "26A304", "26A326", "26A388", "25-1017", "26A512", "26A624"],
+   "new_entries": 1,
+   "blocked": []
+  },
+  "blocked_sites": [],
+  "notes": "명령 목록 최신 항목은 12/7 Order List(전일 확인분), 이후 새 명령 없음. 명령 관련 의견·판결 목록 새 항목 없음. 25-1017 docket에 12/8 변론 항목이 새로 생겨 update로 기록. 변론 내용 보도는 아직 없어 확인하지 못함. 웹 검색은 12월 새 소송 없이 과거 기사 위주(검색 요약 기준): 공화 측 3회(RNC 명부·DOJ 명부·인증), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 7회(변론·우편투표·재획정·SAVE/시민권 증명·선거자금·명부 NVRA·인증). 콜로라도 6개 카운티 canvass board 일부 위원 인증 서명 거부(12/1)와 오하이오 Lucas County 개표 누락 정정(12/5)은 검색 요약만 있어 사건으로 추가하지 않고 다음 실행에서 원문 확인 필요."
+ }
+}
