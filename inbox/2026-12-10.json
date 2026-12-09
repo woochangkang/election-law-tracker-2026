@@ -1,0 +1,22 @@
+{
+ "run_date": "2026-12-10",
+ "window": {"news_from": "2026-12-09", "news_to": "2026-12-10"},
+ "updates": [],
+ "checks": [
+  {"case_id": "usps-rule", "note": "12/10 docket 26A305 기준 9/14 이후 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/10 docket 26A124 기준 8/24 이후 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/10 docket 26A308 기준 9/25 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/10 docket 26A304·26A326·26A388 기준 9/25 이후 새 항목 없음"},
+  {"case_id": "az-mfv", "note": "12/10 docket 25-1017 기준 12/8 변론 이후 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/10 docket 26A512 기준 10/22 이후 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/10 docket 26A624 기준 11/2 이후 새 항목 없음"},
+  {"case_id": "nj-rnc-rolls", "note": "12/10 검색 기준 10/1 수정 소장 이후 법원 판단 보도 확인하지 못함(검색 요약 기준)"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {"searches_R_side": 3, "searches_D_side": 3, "searches_topic": 5, "followups_due": 1, "followups_checked": 1,
+  "scotus": {"term": "26", "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"], "dockets_checked": ["26A305","26A124","26A308","26A304","26A326","26A388","25-1017","26A512","26A624"], "new_entries": 0, "blocked": []},
+  "blocked_sites": [],
+  "notes": "명령 목록 최신은 12/7 Order List(12/8 이후 새 명령 없음). 명령 관련 의견 최신 12/7(비선거 사건), 판결 목록 최신 12/9 Salazar v. Paramount Global(비선거). 추적 docket 9건 모두 새 항목 없음. 웹 검색은 12월 새 소송 없이 과거 기사 위주(검색 요약 기준): 공화 측 3회(RNC 명부·DOJ 명부·인증), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 5회(우편투표·재획정·선거자금·시민권 증명·인증/NJ 명부). 콜로라도 canvass board 인증 거부는 6개 카운티 모두 다수 서명으로 인증된 것으로 검색 요약에 나오나 원문 미확인이라 사건으로 싣지 않음."
+ }
+}
