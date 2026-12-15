@@ -1,0 +1,78 @@
+{
+ "run_date": "2026-12-16",
+ "window": {
+  "news_from": "2026-12-15",
+  "news_to": "2026-12-16"
+ },
+ "updates": [],
+ "checks": [
+  {
+   "case_id": "usps-rule",
+   "note": "12/16 docket 26A305 확인: 마지막 실질 항목 9/14 이후 새 항목 없음"
+  },
+  {
+   "case_id": "eo14399",
+   "note": "12/16 docket 26A124 확인: 마지막 실질 항목 8/24 이후 새 항목 없음"
+  },
+  {
+   "case_id": "save-db",
+   "note": "12/16 docket 26A308 확인: 마지막 실질 항목 9/25 이후 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/16 docket 26A304 확인: 마지막 실질 항목 9/10 이후 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/16 docket 26A326 확인: 마지막 실질 항목 9/10 이후 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/16 docket 26A388 확인: 마지막 실질 항목 9/25 이후 새 항목 없음(12/9 서기 처리: 접수 불가 amicus 서면 반려 표시만 있음, 절차적 사항)"
+  },
+  {
+   "case_id": "az-mfv",
+   "note": "12/16 docket 25-1017 확인: 마지막 실질 항목 12/8 구두변론 이후 새 항목 없음"
+  },
+  {
+   "case_id": "nh-student-id",
+   "note": "12/16 docket 26A512 확인: 마지막 실질 항목 10/22 이후 새 항목 없음"
+  },
+  {
+   "case_id": "ca-doj-ballots",
+   "note": "12/16 docket 26A624 확인: 마지막 실질 항목 11/2 이후 새 항목 없음"
+  }
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {
+  "searches_R_side": 3,
+  "searches_D_side": 3,
+  "searches_topic": 5,
+  "followups_due": 0,
+  "followups_checked": 0,
+  "scotus": {
+   "term": "26",
+   "pages_opened": [
+    "ordersofthecourt/26",
+    "relatingtoorders/26",
+    "slipopinion/26"
+   ],
+   "dockets_checked": [
+    "26A305",
+    "26A124",
+    "26A308",
+    "26A304",
+    "26A326",
+    "26A388",
+    "25-1017",
+    "26A512",
+    "26A624"
+   ],
+   "new_entries": 0,
+   "blocked": []
+  },
+  "blocked_sites": [],
+  "notes": "명령 목록 최신은 12/14 Order List(전회 확인분), 12/15 이후 새 명령 없음. 명령 관련 의견 최신 12/7, 판결 목록 최신 12/9(모두 비선거). 추적 docket 9건 직접 열람: 새 실질 항목 없음(26A388은 12/9 서기 반려 처리 표시만). 후속 확인 대상(§2-A 기준) 해당 사건 없음. 웹 검색은 12월 날짜의 새 선거 소송·판단 없이 과거 기사 위주(검색 요약 기준): 공화 측 3회(RNC 명부·DOJ 명부·인증), 민주 측 3회(DNC·Elias·ACLU/LWV), 주제 5회(우편투표·재획정·선거자금·시민권 증명/SAVE·대법원 긴급신청)."
+ }
+}
