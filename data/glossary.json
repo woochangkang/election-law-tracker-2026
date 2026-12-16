@@ -677,6 +677,15 @@
     "intervenor"
    ],
    "explain_kr": "원래 원고·피고가 아니지만 결과에 이해관계가 있어 법원 허가를 받고 소송에 들어온 당사자입니다."
+  },
+  {
+   "category": "판결 의견",
+   "term": "Munsingwear 취소",
+   "match": [
+    "Munsingwear",
+    "Munsingwear 취소"
+   ],
+   "explain_kr": "Munsingwear vacatur. 소송이 도중에 의미를 잃어(moot) 상급법원이 판단할 수 없게 되었을 때, 하급심 판결을 지워 선례로 남지 않게 하는 관행입니다. 판결이 틀렸다는 뜻은 아닙니다."
   }
  ]
 }

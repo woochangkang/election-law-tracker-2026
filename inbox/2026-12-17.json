@@ -1,0 +1,160 @@
+{
+ "run_date": "2026-12-17",
+ "window": {
+  "news_from": "2026-12-16",
+  "news_to": "2026-12-17"
+ },
+ "updates": [],
+ "checks": [
+  {
+   "case_id": "save-act",
+   "note": "12/17 검색(SAVE America Act Senate)·congress.gov 기준 9/26 이후 새 표결·진전 확인하지 못함"
+  },
+  {
+   "case_id": "usps-rule",
+   "note": "12/17 docket 26A305 확인: 9/14 이후 새 항목 없음"
+  },
+  {
+   "case_id": "eo14399",
+   "note": "12/17 docket 26A124 확인: 8/24 이후 새 항목 없음"
+  },
+  {
+   "case_id": "save-db",
+   "note": "12/17 docket 26A308 확인: 9/25 이후 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/17 docket 26A304 확인: 9/8 이후 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/17 docket 26A326 확인: 9/10 이후 새 항목 없음"
+  },
+  {
+   "case_id": "missouri-map",
+   "note": "12/17 docket 26A388 확인: 9/25 이후 새 항목 없음"
+  },
+  {
+   "case_id": "az-mfv",
+   "note": "12/17 docket 25-1017 확인: 12/8 구두변론 이후 새 항목 없음"
+  },
+  {
+   "case_id": "nh-student-id",
+   "note": "12/17 docket 26A512 확인: 10/22 이후 새 항목 없음"
+  },
+  {
+   "case_id": "ca-doj-ballots",
+   "note": "12/17 docket 26A624 확인: 11/2 이후 새 항목 없음"
+  }
+ ],
+ "new_cases": [
+  {
+   "id": "al-congress-map",
+   "category": "선거구 재획정·투표권법",
+   "title_kr": "앨라배마 연방 하원 선거구 지도 소송(Allen v. Caster 등)",
+   "name_en": "Allen v. Caster / Milligan / Singleton (N.D. Ala. 3-judge court; SCOTUS 26-116·117·118)",
+   "court": "연방대법원 · 앨라배마 북부 연방지법(3인 재판부)",
+   "states": [
+    "AL"
+   ],
+   "status": "ruled",
+   "status_kr": "대법원 12/16 하급심 임시 금지명령 취소 — 2026년 선거는 이미 끝났고, 지도 소송 본안은 하급심에서 계속됩니다(임시 결정이 정리된 것이며 최종 판결이 아닙니다)",
+   "next_date": null,
+   "next_kr": "앨라배마 북부 연방지법 본안 재심리(2028년 예비선거 전을 목표로 일정이 잡혀 있었다고 잭슨 대법관 반대의견이 적음)",
+   "plain_kr": "앨라배마의 연방 하원 선거구 지도가 흑인 유권자의 힘을 약화시킨다는 소송이 몇 년째 이어지고 있습니다. 대법원이 12월 16일, 올해 선거용으로 내려졌다가 이미 효력이 끝난 하급심 임시 명령을 지워 버렸습니다.",
+   "summary_kr": "흑인 유권자들은 앨라배마가 흑인 다수 선거구를 하나만 둔 연방 하원 지도를 만들어 투표권법을 어겼다고 소송을 냈습니다. 하급심은 이 지도가 투표권법 위반이고 의도적 차별이라고 판단했습니다(잭슨 대법관 반대의견이 정리한 경과). 대법원은 Louisiana v. Callais 판결 직후 이 판결을 취소하고 다시 심리하라며 돌려보냈습니다. 하급심은 2026년 선거에만 쓰는 임시 금지명령으로 새 지도를 쓰게 했지만, 대법원이 6월 2일 이를 정지시켜 앨라배마는 기존 지도로 선거를 치렀습니다. 선거가 끝난 뒤인 12월 16일 대법원은 이 임시 명령을 취소하고 항소를 각하하게 했습니다. 지도 소송 자체는 하급심에서 계속됩니다.",
+   "impact_kr": "2026년 선거는 이미 끝났기 때문에 이번 명령이 투표 방법을 바꾸지는 않습니다. 다음 선거(2028년)에 쓸 지도는 하급심에서 다시 다투게 됩니다. 이번 명령이 그 결론을 정한 것은 아닙니다.",
+   "detail": [
+    {
+     "heading": "무엇이 취소됐나",
+     "md": "- 취소된 것: 하급심(3인 재판부)이 2026년 선거에만 새 지도를 쓰라고 한 임시 금지명령.\n- 이유: 명령이 이미 만료돼 항소가 의미를 잃었다는 것(Munsingwear 선례). 명령문은 이 이상 설명하지 않았다.\n- 남은 것: 앨라배마 지도가 투표권법과 헌법을 어겼는지를 따지는 본안 소송은 하급심에서 계속된다.\n- 반대: 잭슨 대법관은 효력이 끝난 임시 명령은 그냥 두면 되고, 취소는 하급심 권한을 무시하는 일이라고 비판했다."
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-16",
+     "text": "연방대법원이 서명 없는 명령으로 하급심 임시 금지명령을 취소하고 제11순회항소법원에 항소 각하를 지시했다. 잭슨 대법관이 반대했다.",
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf",
+     "outlet": "연방대법원 명령",
+     "tier": "court"
+    }
+   ],
+   "sources": [
+    {
+     "label": "대법원 12/16 명령·잭슨 반대의견(PDF)",
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf"
+    }
+   ],
+   "scotus_dockets": [
+    "26-116",
+    "26-117",
+    "26-118"
+   ],
+   "rulings": [
+    {
+     "date": "2026-12-16",
+     "court": "연방대법원",
+     "decision_kr": "앨라배마의 신청을 받아들여, 2026년 선거에만 새 지도를 쓰도록 한 하급심의 임시 금지명령을 취소(vacatur)했다. 이 명령은 이미 효력이 끝나 항소 자체는 의미가 없어졌다고 보고, 제11순회항소법원에는 항소를 각하하라고 지시했다.",
+     "vote": null,
+     "majority": {
+      "author": null,
+      "joined_by": [],
+      "summary_kr": "서명 없는 명령이다. 선거가 끝나 항소가 의미를 잃었다는 이유로 Munsingwear 선례에 따라 하급심 명령을 취소한다고만 밝혔고, 그 밖의 이유는 적지 않았다."
+     },
+     "concurrences": [],
+     "dissents": [
+      {
+       "author": "잭슨",
+       "joined_by": [],
+       "summary_kr": "이미 만료돼 아무도 구속하지 않는 임시 명령까지 취소할 이유가 없다고 비판했다. 앨라배마가 취소 필요성을 제대로 주장하지도 않았고, 하급심이 스스로 '기간 한정'이라고 밝힌 명령이라고 지적했다."
+      }
+     ],
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf",
+     "verified": "primary",
+     "note_kr": "명령문에 표시된 반대는 잭슨 대법관 1명이다. 다른 대법관의 표결은 명령문에 나오지 않는다."
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "category": "판결 의견",
+   "term": "Munsingwear 취소",
+   "match": [
+    "Munsingwear",
+    "Munsingwear 취소"
+   ],
+   "explain_kr": "Munsingwear vacatur. 소송이 도중에 의미를 잃어(moot) 상급법원이 판단할 수 없게 되었을 때, 하급심 판결을 지워 선례로 남지 않게 하는 관행입니다. 판결이 틀렸다는 뜻은 아닙니다."
+  }
+ ],
+ "audit": {
+  "searches_R_side": 3,
+  "searches_D_side": 3,
+  "searches_topic": 6,
+  "followups_due": 1,
+  "followups_checked": 1,
+  "scotus": {
+   "term": "26",
+   "pages_opened": [
+    "ordersofthecourt/26",
+    "relatingtoorders/26",
+    "slipopinion/26"
+   ],
+   "dockets_checked": [
+    "26A305",
+    "26A124",
+    "26A308",
+    "26A304",
+    "26A326",
+    "26A388",
+    "25-1017",
+    "26A512",
+    "26A624"
+   ],
+   "new_entries": 1,
+   "blocked": []
+  },
+  "blocked_sites": [],
+  "notes": "12/16 Order List(Miscellaneous Order)와 명령 관련 의견에서 Allen v. Caster(26-116~118) 확인, PDF 원문 열람. 12/16 명령의 나머지 항목(Nebraska v. Colorado, Shoshone-Bannock, Carroll, NJ 총기)은 비선거. 추적 docket 9건 새 항목 없음. 후속 확인 대상은 save-act(pending, 12/9 이후 8일) 1건: 웹 검색으로 12월 새 진전 확인 못함(검색 요약 기준). 웹 검색은 12월 날짜의 새 선거 소송·판단을 찾지 못했고 과거 기사 위주(검색 요약 기준). 공화 측 3·민주 측 3·주제 6(Alabama·우편투표·재획정·선거자금·SAVE·SCOTUSblog)."
+ }
+}

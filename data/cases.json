@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "source_label": "1차 출처는 연방대법원 docket·판결문과 연방·주 법원 기록, 2차는 SCOTUSblog·Democracy Docket·Brennan Center·Votebeat·언론.",
  "provenance_note": "status: pending 계류 · active 진행 · ruled 판결 · closed 종결 · enjoined 집행정지. 확인 못 한 항목은 '미확인'/【수집 필요】. 2026-09-25 웹 조사(Sonnet 에이전트)와 9월 브리핑 기록으로 초기 작성. 브리핑 기반 이벤트(출처 URL 없음)는 _NIS 전국·상원 일일 브리핑 해당 날짜 기록이 근거. 2026-10-09 us-elections-2026.github.io 의 data/legal_tracker.json 에서 이관(분류명 정리·states 필드 추가). 이후 갱신은 일일 수집 루틴(inbox/) → scripts/build.py. 2026-10-09: 판결 내용(rulings) 일괄 보강 — 판결문·명령 원문 확인(verified=primary) 또는 2차 출처(secondary) 조사, 같은 조사로 save-db·missouri-map·ga-sb189 상태와 usps-rule·doj-rolls·nh-hb1569 현재 상태 서술을 고침.",
  "items": [
@@ -102,7 +102,7 @@
    "states": [
     "US"
    ],
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "rulings": [
     {
      "date": "2026-09-04",
@@ -449,7 +449,7 @@
    "states": [
     "US"
    ],
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "rulings": [
     {
      "date": "2026-06-25",
@@ -1170,7 +1170,7 @@
    "states": [
     "US"
    ],
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "rulings": [
     {
      "date": "2026-06-22",
@@ -1856,7 +1856,7 @@
    "states": [
     "US"
    ],
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-17",
    "plain_kr": "공화당이 유권자 등록 때 여권·출생증명서 같은 시민권 서류를 내게 하고, 투표할 때 사진 신분증을 보이게 하는 연방법을 만들려 했습니다. 하원은 통과시켰지만 상원에서 막혀 법이 되지 않았습니다.",
    "detail": [
     {
@@ -2705,7 +2705,7 @@
    "states": [
     "MO"
    ],
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "rulings": [
     {
      "date": "2026-09-10",
@@ -3139,7 +3139,7 @@
    "states": [
     "AZ"
    ],
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "rulings": [
     {
      "date": "2025-02-25",
@@ -4086,7 +4086,7 @@
     }
    ],
    "first_seen": "2026-10-23",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "status_updated": "2026-10-23",
    "rulings": [
     {
@@ -4225,7 +4225,7 @@
     }
    ],
    "first_seen": "2026-11-03",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-17",
    "status_updated": "2026-11-03",
    "rulings": [
     {
@@ -4516,6 +4516,78 @@
     }
    ],
    "last_date": "2026-11-16"
+  },
+  {
+   "id": "al-congress-map",
+   "category": "선거구 재획정·투표권법",
+   "title_kr": "앨라배마 연방 하원 선거구 지도 소송(Allen v. Caster 등)",
+   "name_en": "Allen v. Caster / Milligan / Singleton (N.D. Ala. 3-judge court; SCOTUS 26-116·117·118)",
+   "court": "연방대법원 · 앨라배마 북부 연방지법(3인 재판부)",
+   "status": "ruled",
+   "status_kr": "대법원 12/16 하급심 임시 금지명령 취소 — 2026년 선거는 이미 끝났고, 지도 소송 본안은 하급심에서 계속됩니다(임시 결정이 정리된 것이며 최종 판결이 아닙니다)",
+   "summary_kr": "흑인 유권자들은 앨라배마가 흑인 다수 선거구를 하나만 둔 연방 하원 지도를 만들어 투표권법을 어겼다고 소송을 냈습니다. 하급심은 이 지도가 투표권법 위반이고 의도적 차별이라고 판단했습니다(잭슨 대법관 반대의견이 정리한 경과). 대법원은 Louisiana v. Callais 판결 직후 이 판결을 취소하고 다시 심리하라며 돌려보냈습니다. 하급심은 2026년 선거에만 쓰는 임시 금지명령으로 새 지도를 쓰게 했지만, 대법원이 6월 2일 이를 정지시켜 앨라배마는 기존 지도로 선거를 치렀습니다. 선거가 끝난 뒤인 12월 16일 대법원은 이 임시 명령을 취소하고 항소를 각하하게 했습니다. 지도 소송 자체는 하급심에서 계속됩니다.",
+   "impact_kr": "2026년 선거는 이미 끝났기 때문에 이번 명령이 투표 방법을 바꾸지는 않습니다. 다음 선거(2028년)에 쓸 지도는 하급심에서 다시 다투게 됩니다. 이번 명령이 그 결론을 정한 것은 아닙니다.",
+   "states": [
+    "AL"
+   ],
+   "next_date": null,
+   "next_kr": "앨라배마 북부 연방지법 본안 재심리(2028년 예비선거 전을 목표로 일정이 잡혀 있었다고 잭슨 대법관 반대의견이 적음)",
+   "scotus_dockets": [
+    "26-116",
+    "26-117",
+    "26-118"
+   ],
+   "detail": [
+    {
+     "heading": "무엇이 취소됐나",
+     "md": "- 취소된 것: 하급심(3인 재판부)이 2026년 선거에만 새 지도를 쓰라고 한 임시 금지명령.\n- 이유: 명령이 이미 만료돼 항소가 의미를 잃었다는 것(Munsingwear 선례). 명령문은 이 이상 설명하지 않았다.\n- 남은 것: 앨라배마 지도가 투표권법과 헌법을 어겼는지를 따지는 본안 소송은 하급심에서 계속된다.\n- 반대: 잭슨 대법관은 효력이 끝난 임시 명령은 그냥 두면 되고, 취소는 하급심 권한을 무시하는 일이라고 비판했다."
+    }
+   ],
+   "litigation": null,
+   "plain_kr": "앨라배마의 연방 하원 선거구 지도가 흑인 유권자의 힘을 약화시킨다는 소송이 몇 년째 이어지고 있습니다. 대법원이 12월 16일, 올해 선거용으로 내려졌다가 이미 효력이 끝난 하급심 임시 명령을 지워 버렸습니다.",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "text": "연방대법원이 서명 없는 명령으로 하급심 임시 금지명령을 취소하고 제11순회항소법원에 항소 각하를 지시했다. 잭슨 대법관이 반대했다.",
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf",
+     "outlet": "연방대법원 명령",
+     "tier": "court"
+    }
+   ],
+   "sources": [
+    {
+     "label": "대법원 12/16 명령·잭슨 반대의견(PDF)",
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf"
+    }
+   ],
+   "first_seen": "2026-12-17",
+   "last_checked": "2026-12-17",
+   "status_updated": "2026-12-17",
+   "rulings": [
+    {
+     "date": "2026-12-16",
+     "court": "연방대법원",
+     "decision_kr": "앨라배마의 신청을 받아들여, 2026년 선거에만 새 지도를 쓰도록 한 하급심의 임시 금지명령을 취소(vacatur)했다. 이 명령은 이미 효력이 끝나 항소 자체는 의미가 없어졌다고 보고, 제11순회항소법원에는 항소를 각하하라고 지시했다.",
+     "vote": null,
+     "majority": {
+      "author": null,
+      "joined_by": [],
+      "summary_kr": "서명 없는 명령이다. 선거가 끝나 항소가 의미를 잃었다는 이유로 Munsingwear 선례에 따라 하급심 명령을 취소한다고만 밝혔고, 그 밖의 이유는 적지 않았다."
+     },
+     "concurrences": [],
+     "dissents": [
+      {
+       "author": "잭슨",
+       "joined_by": [],
+       "summary_kr": "이미 만료돼 아무도 구속하지 않는 임시 명령까지 취소할 이유가 없다고 비판했다. 앨라배마가 취소 필요성을 제대로 주장하지도 않았고, 하급심이 스스로 '기간 한정'이라고 밝힌 명령이라고 지적했다."
+      }
+     ],
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf",
+     "verified": "primary",
+     "note_kr": "명령문에 표시된 반대는 잭슨 대법관 1명이다. 다른 대법관의 표결은 명령문에 나오지 않는다."
+    }
+   ],
+   "last_date": "2026-12-16"
   }
  ]
 }
