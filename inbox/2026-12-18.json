@@ -1,0 +1,25 @@
+{
+ "run_date": "2026-12-18",
+ "window": {"news_from": "2026-12-17", "news_to": "2026-12-18"},
+ "updates": [],
+ "checks": [
+  {"case_id": "eo14248", "note": "12/18 검색 기준 DC순회 항소심 결정·변론 일정 새로 확인하지 못함(검색 요약 기준)"},
+  {"case_id": "ak-taylor", "note": "12/18 검색 기준 Taylor 관련 새 법원 판단 확인하지 못함(검색 요약 기준)"},
+  {"case_id": "usps-rule", "note": "12/18 docket 26A305 확인: 9/14 이후 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/18 docket 26A124 확인: 8/24 이후 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/18 docket 26A308 확인: 9/25 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/18 docket 26A304 확인: 9/8 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/18 docket 26A326 확인: 9/10 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/18 docket 26A388 확인: 9/25 이후 새 항목 없음"},
+  {"case_id": "az-mfv", "note": "12/18 docket 25-1017 확인: 12/8 구두변론 이후 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/18 docket 26A512 확인: 10/22 이후 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/18 docket 26A624 확인: 11/2 이후 새 항목 없음"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {"searches_R_side": 3, "searches_D_side": 3, "searches_topic": 5, "followups_due": 2, "followups_checked": 2,
+  "scotus": {"term": "26", "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"], "dockets_checked": ["26A305", "26A124", "26A308", "26A304", "26A326", "26A388", "25-1017", "26A512", "26A624", "26-116"], "new_entries": 0, "blocked": []},
+  "blocked_sites": [],
+  "notes": "대법원 명령 목록 최신은 12/16(Allen v. Caster, 전날 기록), 명령 관련 의견 최신 12/16, 판결 최신 12/10 비선거. 추적 docket 새 항목 없음(26-116은 12/16 명령 그대로). 웹 검색은 12월 날짜의 새 선거 소송·판단을 찾지 못했고 과거 기사 위주(검색 요약 기준). 후속 확인 2건(eo14248, ak-taylor)은 웹 검색으로만 확인해 원문 docket은 열지 못했다. 12/3자 Democracy Docket 기사('연방 유권자 명단 2028 선거용 추진')는 제목만 보아 내용을 확인하지 못했다. 공화 측 3(RNC 명부·DOJ 명부 소송·시민권 증명)·민주 측 3(DNC·Elias·ACLU/LWV)·주제 5(우편투표·재획정·인증·선거자금·등록명부)에 후속 확인용 2회 별도."
+ }
+}
