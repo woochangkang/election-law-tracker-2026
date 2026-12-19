@@ -1,0 +1,26 @@
+{
+ "run_date": "2026-12-20",
+ "window": {"news_from": "2026-12-19", "news_to": "2026-12-20"},
+ "updates": [
+  {"case_id": "nj-rnc-rolls", "date": "2026-11-25",
+   "text": "NAACP 뉴저지 지부 등 3개 단체가 피고 쪽에 참가하겠다는 신청(소송 참가 신청)을 냈다. 법원이 신청을 처리했는지는 확인하지 못했다",
+   "url": "https://www.democracydocket.com/cases/new-jersey-voter-roll-records-challenge-ii/", "outlet": "Democracy Docket", "tier": "advocacy"}
+ ],
+ "checks": [
+  {"case_id": "usps-rule", "note": "12/20 docket 26A305 확인: 9/14 이후 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/20 docket 26A124 확인: 8/24 이후 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/20 docket 26A308 확인: 9/25 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/20 docket 26A304·26A326·26A388 확인: 새 항목 없음"},
+  {"case_id": "az-mfv", "note": "12/20 docket 25-1017 확인: 12/8 구두변론 이후 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/20 docket 26A512 확인: 10/22 이후 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/20 docket 26A624 확인: 11/2 이후 새 항목 없음"},
+  {"case_id": "al-congress-map", "note": "12/20 docket 26-116·26-117·26-118 확인: 12/16 명령 이후 새 항목 없음"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {"searches_R_side": 3, "searches_D_side": 3, "searches_topic": 5, "followups_due": 1, "followups_checked": 1,
+  "scotus": {"term": "26", "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"], "dockets_checked": ["26A305", "26A124", "26A308", "26A304", "26A326", "26A388", "25-1017", "26A512", "26A624", "26-116", "26-117", "26-118"], "new_entries": 0, "blocked": []},
+  "blocked_sites": [],
+  "notes": "대법원 명령 목록 최신 12/16(Misc. Order), Order List 12/14, 명령 관련 의견 최신 12/16(Allen v. Caster), 판결 최신 12/9(비선거). 명령 목록은 제목 없이 날짜만 나와 PDF 본문은 열지 못했다(추적 docket과 의견 목록 기준으로 선거 관련 새 항목 없음). 후속 확인 대상은 nj-rnc-rolls 1건(Democracy Docket 사건 페이지만 확인, 법원 기록 미확인). 웹 검색은 12월 날짜의 새 선거 소송·판단을 찾지 못했다(검색 요약 기준)."
+ }
+}
