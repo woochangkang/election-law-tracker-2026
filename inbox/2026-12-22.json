@@ -1,0 +1,23 @@
+{
+ "run_date": "2026-12-22",
+ "window": {"news_from": "2026-12-21", "news_to": "2026-12-22"},
+ "updates": [],
+ "checks": [
+  {"case_id": "usps-rule", "note": "12/22 docket 26A305 확인: 9/14 이후 새 항목 없음"},
+  {"case_id": "eo14399", "note": "12/22 docket 26A124 확인: 8/24 이후 새 항목 없음"},
+  {"case_id": "save-db", "note": "12/22 docket 26A308 확인: 9/25 이후 새 항목 없음"},
+  {"case_id": "missouri-map", "note": "12/22 docket 26A304·26A326·26A388 확인: 9/25 이후 새 항목 없음"},
+  {"case_id": "az-mfv", "note": "12/22 docket 25-1017 확인: 12/8 구두변론 이후 새 항목 없음"},
+  {"case_id": "nh-student-id", "note": "12/22 docket 26A512 확인: 10/22 이후 새 항목 없음"},
+  {"case_id": "ca-doj-ballots", "note": "12/22 docket 26A624 확인: 11/2 이후 새 항목 없음"},
+  {"case_id": "al-congress-map", "note": "12/22 docket 26-116·26-117·26-118 확인: 12/16 명령 이후 새 항목 없음"},
+  {"case_id": "nj-ocean-purge", "note": "12/22 웹 검색 기준 10/13 가처분 기각 이후 새 보도를 찾지 못함(검색 요약 기준, 법원 기록 미확인)"}
+ ],
+ "new_cases": [],
+ "glossary": [],
+ "audit": {"searches_R_side": 3, "searches_D_side": 3, "searches_topic": 5, "followups_due": 1, "followups_checked": 1,
+  "scotus": {"term": "26", "pages_opened": ["ordersofthecourt/26", "relatingtoorders/26", "slipopinion/26"], "dockets_checked": ["26A305", "26A124", "26A308", "26A304", "26A326", "26A388", "25-1017", "26A512", "26A624", "26-116", "26-117", "26-118"], "new_entries": 0, "blocked": []},
+  "blocked_sites": [],
+  "notes": "명령 목록 최신 12/16(Misc. Order)·12/14(Order List), 명령 관련 의견 최신 12/16(Allen v. Caster), 판결 최신 12/9(비선거). 명령 목록은 날짜만 확인했고 PDF 본문은 열지 못했다. 후속 확인 nj-ocean-purge는 법원 기록을 열지 못하고 웹 검색으로만 확인했다. 검색 결과는 대부분 과거 기사이고 12월 22일 기준 새 선거 소송·판단은 찾지 못했다(검색 요약 기준)."
+ }
+}
