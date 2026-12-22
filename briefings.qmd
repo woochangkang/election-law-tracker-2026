@@ -1,6 +1,6 @@
 ---
 title: "일일 브리핑"
-subtitle: "매일 아침(한국 시간) 수집 결과를 정리한 법·제도 브리핑"
+subtitle: "매주 월요일 아침(한국 시간) 수집 결과를 정리한 법·제도 브리핑. 2026-12-22까지는 매일 발행"
 listing:
   contents: "briefings/*.md"
   sort: "date desc"

@@ -6,8 +6,8 @@ late_after_days를 넘으면 '자료 지연'으로 표시한다. 렌더를 막�
 """
 import datetime, glob, json, os
 
-BASIS = "일일 수집일"
-LATE_AFTER_DAYS = 2
+BASIS = "수집일"
+LATE_AFTER_DAYS = 8  # 2026-12-22부터 매주 월요일 1회 수집
 
 
 def data_as_of():
