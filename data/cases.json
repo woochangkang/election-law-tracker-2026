@@ -4031,15 +4031,15 @@
    "title_kr": "뉴햄프셔 대학생 신분증 사용 제한 — 대법원 10/22 정지",
    "name_en": "Scanlan v. Coalition for Open Democracy (D.N.H. No. 1:26-cv-647 / U.S. Supreme Court No. 26A512)",
    "court": "뉴햄프셔 연방지법 → 연방대법원(긴급신청)",
-   "status": "enjoined",
-   "status_kr": "임시 결정 번복입니다. 연방지법이 10/2에 일부 막은 명령을 연방대법원이 10/22 항소 결과가 나올 때까지 정지시켰습니다. 그래서 주 정부의 4월 지침이 11월 선거에도 적용될 수 있습니다.",
+   "status": "active",
+   "status_kr": "임시 결정 번복입니다. 연방지법이 10/2에 일부 막은 명령을 연방대법원이 10/22 항소와 상고 절차가 끝날 때까지 정지시켰습니다. 그래서 주 정부의 4월 지침이 11월 선거에도 적용될 수 있습니다.",
    "summary_kr": "뉴햄프셔는 2026년 4월 HB 323을 통과시켜 학생증을 투표 때 당연히 인정되는 신분증 목록에서 뺐습니다. 그 뒤 주 국무장관실은 학생증을 등록·부재자투표 신청·투표소 확인 어디에도 쓸 수 없다고 안내했습니다(4월 지침). 시민단체 Coalition for Open Democracy는 8월 11일 소송을 냈습니다. 연방지법은 10월 2일 법 자체는 막지 않았지만, 지침이 법보다 더 나갔다고 보고 그 부분을 막았습니다. 학생증을 신분 확인의 보조 증거로 고려하는 것까지 막은 점이 문제였습니다. 연방대법원은 10월 22일 Jackson 대법관만 반대한 가운데 이 명령들을 정지시켰습니다.",
-   "impact_kr": "연방대법원 정지로 4월 지침을 막은 명령의 효력이 항소심 결과가 나올 때까지 멈췄습니다. 그 결과 뉴햄프셔 유권자에게 학생증만으로 신분을 밝히기 어려울 수 있습니다. 다만 정지 이후 주가 실제로 어떤 안내를 하는지는 확인하지 못했습니다.",
+   "impact_kr": "연방대법원 정지로 4월 지침을 막은 명령의 효력이 항소와 상고 절차가 끝날 때까지 멈췄습니다. 그 결과 뉴햄프셔 유권자에게 학생증만으로 신분을 밝히기 어려울 수 있습니다. 다만 정지 이후 주가 실제로 어떤 안내를 하는지는 확인하지 못했습니다.",
    "states": [
     "NH"
    ],
    "next_date": null,
-   "next_kr": "제1순회항소법원 항소 심리 — 일정 확인하지 못함",
+   "next_kr": "제1순회항소법원의 항소 각하 신청 판단(사건 번호 26-2132). 12월 10일 명령은 이 판단 때까지 서면 제출을 멈췄다. 그 뒤 진행은 확인하지 못함",
    "scotus_dockets": [
     "26A512"
    ],
@@ -4073,15 +4073,22 @@
     {
      "date": "2026-10-22",
      "text": "연방대법원이 10/2·10/5 가처분 명령을 항소심과 상고 절차가 끝날 때까지 정지했다. Jackson 대법관 반대.",
-     "url": "https://www.supremecourt.gov/opinions/26pdf/26a512_6j37.pdf",
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26a512_new_daeh.pdf",
      "outlet": "Supreme Court",
+     "tier": "court"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "제1순회항소법원이 항소 각하 신청을 판단할 때까지 서면 제출을 멈췄다. 각하 신청은 아직 판단하지 않았다.",
+     "url": "https://www.democracydocket.com/wp-content/uploads/2026/08/2026-12-10-Order.pdf",
+     "outlet": "제1순회항소법원",
      "tier": "court"
     }
    ],
    "sources": [
     {
      "label": "연방대법원 10/22 명령·반대의견(PDF)",
-     "url": "https://www.supremecourt.gov/opinions/26pdf/26a512_6j37.pdf"
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26a512_new_daeh.pdf"
     },
     {
      "label": "연방대법원 docket 26A512",
@@ -4090,11 +4097,15 @@
     {
      "label": "연방지법 10/2 명령(PDF)",
      "url": "https://www.democracydocket.com/wp-content/uploads/2026/08/2026-10-02-Order.pdf"
+    },
+    {
+     "label": "제1순회항소법원 12/10 명령(PDF)",
+     "url": "https://www.democracydocket.com/wp-content/uploads/2026/08/2026-12-10-Order.pdf"
     }
    ],
    "first_seen": "2026-10-23",
-   "last_checked": "2026-12-22",
-   "status_updated": "2026-10-23",
+   "last_checked": "2026-12-26",
+   "status_updated": "2026-12-26",
    "rulings": [
     {
      "date": "2026-10-22",
@@ -4114,12 +4125,12 @@
        "summary_kr": "이 명령은 주법을 그대로 두고 오해를 부르는 공무원 발언만 바로잡게 했으므로 Purcell 원칙이 말하는 규칙 변경이 아니라고 봤다."
       }
      ],
-     "url": "https://www.supremecourt.gov/opinions/26pdf/26a512_6j37.pdf",
+     "url": "https://www.supremecourt.gov/opinions/26pdf/26a512_new_daeh.pdf",
      "verified": "primary",
      "note_kr": "반대 표시는 잭슨 1명만 확인된다. 표결 전체 수는 명령에 적혀 있지 않다."
     }
    ],
-   "last_date": "2026-10-22"
+   "last_date": "2026-12-10"
   },
   {
    "id": "nj-ocean-purge",
