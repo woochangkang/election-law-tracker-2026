@@ -48,6 +48,11 @@ jobs:
       - run: python3 scripts/gen_pages.py
       - run: python3 scripts/gen_pages.py --briefings   # 작업 공간에서만 용어 풀이를 단다(커밋 안 함)
       - run: quarto render
+      # 비밀번호 관문(StatiCrypt, 2026-12-26 교수님 지시). 비밀번호가 없거나 평문이 남으면 여기서 실패해 배포하지 않는다.
+      - name: Lock pages (StatiCrypt)
+        run: scripts/encrypt_site.sh
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
