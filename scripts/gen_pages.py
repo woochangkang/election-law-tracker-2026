@@ -12,7 +12,6 @@ import html
 import json
 import re
 import shutil
-from collections import Counter
 from pathlib import Path
 
 from check_collection_audit import collection_notice
@@ -21,6 +20,9 @@ REPO = Path(__file__).resolve().parent.parent
 GEN, CASES = REPO / "_gen", REPO / "cases"
 STATUS_KR = {"pending": "계류", "active": "진행", "ruled": "판결", "closed": "종결", "enjoined": "집행정지"}
 STATUS_ORDER = ["enjoined", "pending", "active", "ruled", "closed"]
+# 첫 화면의 상태 색과 기호. 미국 연구 사이트 공통 규칙이고 2028 선거법 쪽과 같다
+STATUS_TONE = {"enjoined": ("s-fail", "✕"), "pending": ("s-pres", "◔"), "active": ("s-live", "▶"), "ruled": ("s-end", "■"), "closed": ("s-stale", "□")}
+RESULT_URL = "https://us-elections-2026.github.io/issues/2026-12-14.html"   # 선거 결과 집계의 출처(12월 20일 발행 주간호)
 STATE_KR = {"US": "연방", "AL": "앨라배마", "AK": "알래스카", "AZ": "애리조나", "AR": "아칸소", "CA": "캘리포니아",
             "CO": "콜로라도", "CT": "코네티컷", "DE": "델라웨어", "FL": "플로리다", "GA": "조지아", "HI": "하와이",
             "ID": "아이다호", "IL": "일리노이", "IN": "인디애나", "IA": "아이오와", "KS": "캔자스", "KY": "켄터키",
@@ -113,6 +115,10 @@ def recent_events(items, today=None):
     return sorted(((e, c) for c in items for e in c.get("events", [])
                    if start <= dt.date.fromisoformat(e["date"]) <= today),
                   key=lambda z: z[0]["date"], reverse=True)
+
+
+def kday(d):
+    return f"{int(d[5:7])}월 {int(d[8:10])}일" if d else "미확인"
 
 
 def cell(s):
@@ -229,29 +235,46 @@ def main():
     shutil.rmtree(GEN, ignore_errors=True); GEN.mkdir(exist_ok=True)
     shutil.rmtree(CASES, ignore_errors=True); CASES.mkdir(exist_ok=True)
 
-    # 개요: 상태별 건수 · 다가오는 기일 · 최근 2주 움직임
-    cnt = Counter(c["status"] for c in items)
-    # 상태 상자 = 필터 버튼(assets/filter.js). 아래 목록의 data-status 로 보이기/숨기기.
-    o = [f'<div class="kpis" role="group" aria-label="상태로 거르기">' + "".join(
-        f'<button type="button" class="kpi" data-filter="{s}" aria-pressed="false"><div class="n">{cnt.get(s, 0)}</div>'
-        f'<div class="l">{badge(s)}</div></button>' for s in STATUS_ORDER)
-        + f'<button type="button" class="kpi" data-filter="all" aria-pressed="true"><div class="n">{len(items)}</div>'
-          f'<div class="l">전체 사건</div></button></div>\n',
-        f'<p class="mu">기준 {doc.get("as_of")} · 상자를 누르면 그 상태의 사건만 보입니다 · 상태 정의는 [자료와 방법](about.qmd)</p>\n',
-        '<ul class="case-filter">'] + [
-        f'<li data-status="{c["status"]}">{badge(c["status"])} <a href="cases/{c["id"]}.html">{c["title_kr"]}</a>'
-        f' <span class="mu">— {c.get("status_kr") or ""}</span></li>'
-        for c in sorted(sorted(items, key=lambda c: c.get("last_date") or "", reverse=True), key=lambda c: STATUS_ORDER.index(c["status"]))] + ['</ul>\n']
+    # 개요: 상태별 건수(누르면 아래 목록을 거른다) · 다가오는 기일 · 최근 2주 움직임 · 상태로 묶은 사건 목록
+    n_open = sum(c["status"] in ("enjoined", "pending", "active") for c in items)
+    order = sorted(sorted(items, key=lambda c: c.get("last_date") or "", reverse=True), key=lambda c: STATUS_ORDER.index(c["status"]))
+    groups = [(s, [c for c in order if c["status"] == s]) for s in STATUS_ORDER]
+    # 상태 줄 = 필터 버튼(assets/filter.js). 아래 목록의 data-status 로 보이기/숨기기. 네모 하나가 사건 하나다.
+    o = [f'<p class="r-note"><b>11월 3일 선거는 끝났습니다.</b> 결과는 상원 민주 56, 공화 44, 하원 민주 260, 공화 175, 주지사 민주 30, 공화 20입니다(<a href="{RESULT_URL}">중간선거 사이트의 12월 20일 주간호</a>). '
+         f'선거 규칙을 둘러싼 사건 {len(items)}건 가운데 {n_open}건은 집행정지, 계류, 진행 상태로 남아 있습니다. 사건 설명에는 선거 전에 쓴 문장이 있으므로 사건마다 적은 날짜를 함께 보십시오.</p>\n',
+         '<div class="r-two">', '<section class="r-box">',
+         f'<div class="r-bh"><h2>사건 {len(items)}건의 지금 상태</h2><span>누르면 아래 목록에서 그 상태만 보입니다</span></div>',
+         '<div class="kpis" role="group" aria-label="상태로 거르기">' + "".join(
+             f'<button type="button" class="kpi r-st {STATUS_TONE[s][0]}" data-filter="{s}" aria-pressed="false"><i aria-hidden="true">{STATUS_TONE[s][1]}</i><b>{STATUS_KR[s]}</b>'
+             f'<strong>{len(g)}</strong><span class="r-sq" aria-hidden="true">' + "".join(f'<u class="k" data-tip="{html.escape(c["title_kr"], quote=True)}"></u>' for c in g) + '</span></button>' for s, g in groups)
+         + f'<button type="button" class="kpi r-st" data-filter="all" aria-pressed="true"><i aria-hidden="true">≡</i><b>전체 사건</b><strong>{len(items)}</strong></button></div>',
+         '<p class="r-key"><span>네모 하나가 사건 하나입니다</span><span>판결은 법원 결정이 나온 상태이고 항소 같은 후속 절차가 남았을 수 있습니다. <a href="about.html">상태의 뜻</a></span></p></section>',
+         '<section class="r-box">\n']
     up = sorted((c for c in items if c.get("next_date") and dt.date.fromisoformat(c["next_date"]) >= today - dt.timedelta(days=3)),
                 key=lambda c: c["next_date"])
-    o.append(collection_notice(REPO / "inbox"))
-    o.append("\n## 다가오는 기일\n")
-    o += [f"- <b class=\"d\">{c['next_date']}</b> [{c['title_kr']}](cases/{c['id']}.qmd) — {c.get('next_kr') or ''}" for c in up] \
-        or ["- 날짜가 정해진 다음 기일이 없습니다. 각 사건의 「다음」 칸에 날짜 미정 절차가 적혀 있습니다."]
     recent = recent_events(items, today)
-    o.append("\n\n## 최근 2주 움직임\n")
-    o += [ev_line(e, c) for e, c in recent] or ["- 최근 2주 안에 기록된 움직임이 없습니다."]
-    (GEN / "overview.md").write_text(G.page("\n".join(o) + "\n", box=False))
+    side = ["## 최근 2주 움직임\n"]
+    side += [ev_line(e, c) for e, c in recent] or ["- 최근 2주 안에 기록된 움직임이 없습니다."]
+    side.append("\n## 다가오는 기일\n")
+    side += [f"- <b class=\"d\">{c['next_date']}</b> [{c['title_kr']}](cases/{c['id']}.qmd) — {c.get('next_kr') or ''}" for c in up] \
+        or ["- 날짜가 정해진 다음 기일이 없습니다. 날짜가 정해지지 않은 절차는 각 사건의 「다음」 칸에 있습니다."]
+    top, o = o, side + ["\n</section></div>\n", '<div class="case-filter">']
+    for s, g in groups:
+        if not g:
+            continue
+        o.append(f'<section class="u-sec {STATUS_TONE[s][0]}" data-status="{s}"><div class="u-band"><i aria-hidden="true">{STATUS_TONE[s][1]}</i><h2><!--{s}-->{len(g)}건</h2></div>')
+        for c in g:
+            nd, last = c.get("next_date"), c.get("last_date") or ""
+            late = nd and nd < today.isoformat() and last < nd   # 기일이 지났는데 그 뒤 기록이 없는 사건
+            o.append(f'<div class="u-row case"><div><a class="u-nm" href="cases/{c["id"]}.html">{c["title_kr"]}</a>'
+                     f'<span class="u-one">{c.get("status_kr") or ""}</span><span class="u-sub"><span class="u-tag">{c["category"].replace("·", ", ")}</span>{", ".join(STATE_KR.get(x, x) for x in c.get("states") or [])}</span></div>'
+                     f'<p class="u-meta">최근 기록 <b>{kday(last)}</b> <br>{"지난 기일" if late else "다음 기일"} <b>{kday(nd) + (", 결과 미확인" if late else "") if nd else "미정"}</b> <br>이 설명을 쓴 날 {kday(c.get("status_updated"))} <br>마지막 확인 {kday(c.get("last_checked"))}</p></div>')
+        o.append('</section>')
+    o.append('</div>\n')
+    o.append(collection_notice(REPO / "inbox"))
+    # 용어 풀이는 글에만 단다. 상태 단추와 묶음 제목 안에는 넣지 않는다
+    (GEN / "overview.md").write_text("\n".join(top) + "\n" + re.sub(
+        r"<!--(\w+)-->(?=\d+건</h2>)", lambda m: STATUS_KR[m[1]] + " ", G.page("\n".join(o) + "\n", box=False)))
 
     # 사건표
     rows = sorted(items, key=lambda c: (c.get("last_date") or ""), reverse=True)

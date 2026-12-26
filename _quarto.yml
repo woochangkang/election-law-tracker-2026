@@ -6,6 +6,7 @@ project:
     - "cases/*.qmd"
     - "briefings/*.md"
   pre-render: scripts/write_status.py   # 허브가 읽는 status.json (자료 기준일)
+  post-render: scripts/look_site.py   # 제목 띠와 메뉴, 보관 띠
   resources:
     - status.json
     - assets/*.js
