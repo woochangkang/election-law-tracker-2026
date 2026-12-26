@@ -38,6 +38,8 @@ format:
     lang: ko
     toc: false
     include-in-header:
-      text: |
-        <link rel="preconnect" href="https://cdn.jsdelivr.net">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+      - text: |
+          <link rel="preconnect" href="https://cdn.jsdelivr.net">
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+      - file: assets/u-head.html   # 허브로 돌아가는 줄 (정본은 projects/US_Congress/site_common)
+    include-after-body: assets/u-after.html
